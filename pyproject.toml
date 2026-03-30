@@ -1,0 +1,29 @@
+[project]
+name = "venture-signal"
+version = "0.1.0"
+description = "Ingest startup news, extract venture signals, and store embeddings for semantic search."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "psycopg[binary]",
+    "pgvector",
+    "sentence-transformers",
+    "spacy",
+    "apscheduler",
+    "httpx",
+    "python-dotenv",
+    "pydantic",
+    "pydantic-settings",
+    "datasketch",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
